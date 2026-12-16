@@ -30,10 +30,7 @@ You may not:
 
 More illustrations in the same style are at https://illos.dev.
 
-## Manche adaptation
-Original template and Illos illustrations are credited above. The provided brand mark is not licensed by this notice. The illustrations are embedded in the site, not offered as a separate asset pack.
 
-## Embedded font notices
 Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter) Inter-Italic[opsz,wght].ttf: Copyright 2016 The Inter Project Authors (https://github.com/rsms/inter)
 
 This Font Software is licensed under the SIL Open Font License, Version 1.1.
