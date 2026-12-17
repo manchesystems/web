@@ -30,3 +30,7 @@ Static audit confirmed local landing anchors, workspace route names, viewport me
 Keep attribution and applicable license terms. Illos illustrations are embedded in the website only and excluded from the MIT grant; do not redistribute them separately. Original Manche brand assets are not automatically licensed for reuse.
 
 [Documentation](https://github.com/manchesystems/docs) · [GitHub](https://github.com/manchesystems) · [Official X](https://x.com/MancheSystemsHQ) · [Website](https://manchesystems.pro)
+
+## Automated validation
+
+Run `node scripts/check.mjs` (Node.js 22+) to validate local routes, anchors, required files and the custom domain configuration. This is a static check, not a browser or live-network test.
