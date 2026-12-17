@@ -7,12 +7,13 @@ for(const [name,html] of [['landing',landing],['workspace',workspace]]){
   assert.doesNotMatch(html,/<style(?:\s|>)/i);
   const css=[...html.matchAll(/<link rel="stylesheet" href="(src\/styles\/[^"]+)">/g)].map(m=>m[1]);
   const js=[...html.matchAll(/<script src="(src\/scripts\/[^"]+)"><\/script>/g)].map(m=>m[1]);
-  assert.equal(css.length,name==='landing'?8:1);
-  assert.equal(js.length,2);
+  assert.equal(css.length,name==='landing'?9:1);
+  assert.equal(js.length,name==='landing'?3:2);
   for(const path of [...css,...js]) assert.ok(existsSync(path),'Missing asset '+path);
   assert.match(readFileSync(css[0],'utf8'),/@media/);
   assert.ok(js[0].endsWith('-theme.js'));
   assert.ok(js[1].endsWith('-app.js'));
+  if(name==='landing'){assert.ok(js[2].endsWith('token-ca.js'));assert.match(html,/id="manche-ca"/);}
   for(const path of js)execFileSync(process.execPath,['--check',path],{stdio:'inherit'});
 }
 for(const name of ['intake','context','agents','docs','connections','security']){
