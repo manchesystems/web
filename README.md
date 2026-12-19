@@ -42,10 +42,7 @@ Run `node scripts/check.mjs` (Node.js 22+) to validate local routes, anchors, re
 
 The site uses native HTML, CSS and JavaScript with separate page-specific assets and no build step. The extraction preserves the original markup and script bodies, stylesheet order, SVG geometry, and animation rules. Serve from the repository root or GitHub Pages; do not copy only the HTML files. This refactor does not migrate the UI to a framework or change the existing design.
 
-## Token contract
+## Token
 
-- Token: `$MANCHE`
+- Token: `$MNCH`
 - Network: Robinhood Chain
-- Contract address: `0xa54ee2ffa869fa5096b54323258cacb7e5982e46`
-
-This is the project-supplied token address, not a deployment address for the experimental evidence registry.
